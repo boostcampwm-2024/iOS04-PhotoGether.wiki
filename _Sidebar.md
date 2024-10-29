@@ -8,9 +8,9 @@
 - [스프린트 백로그]()
 
 ### 🫶🏻 팀 기록
-- [데일리 스크럼](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [회의록](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [회고록](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [데일리 스크럼](https://www.notion.so/0hooni/3defa0ff0b124e488031158d320aeecd?pvs=25)
+- [회의록](https://www.notion.so/0hooni/05cb406cd61f460ba7294ae3ffa31f7e?pvs=25)
+- [회고록](https://www.notion.so/0hooni/f7c9fe5c0fff4649a1e43f803ae17a70?pvs=25)
 
 ## 📝 아티클
 
