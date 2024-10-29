@@ -8,7 +8,7 @@
 - [스프린트 백로그]()
 
 ### 🫶🏻 팀 기록
-- [회의록](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/회의록)
+- [회의록](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [데일리 스크럼](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/데일리스크럼)
 - [회고록](https://github.com/boostcampwm-2024/ios04-boostproject/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
