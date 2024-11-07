@@ -15,7 +15,7 @@
 ## 📝 아티클
 
 ### 🔮 의사 결정 문서
-- []()
+- [서버 스펙 산정 ADR](https://github.com/boostcampwm-2024/iOS04-PhotoGether/wiki/%EC%84%9C%EB%B2%84-%EC%8A%A4%ED%8E%99-%EC%82%B0%EC%A0%95-ADR)
 
 ### 🎯 우리 팀의 도전
 - [1주차 도전]()
