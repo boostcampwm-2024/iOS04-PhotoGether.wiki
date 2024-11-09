@@ -14,11 +14,11 @@
 
 ## 📝 아티클
 
+### ✨ 주간 공동 아티클
+- [실시간 통신 프로토콜로 WebRTC를 사용하게 된 이유](https://github.com/boostcampwm-2024/iOS04-PhotoGether/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%86%B5%EC%8B%A0-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C%EB%A1%9C-WebRTC%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0)
+
 ### 🔮 의사 결정 문서
 - [서버 스펙 산정 ADR](https://github.com/boostcampwm-2024/iOS04-PhotoGether/wiki/%EC%84%9C%EB%B2%84-%EC%8A%A4%ED%8E%99-%EC%82%B0%EC%A0%95-ADR)
-
-### 🎯 우리 팀의 도전
-- [1주차 도전]()
 
 ### 🔥 트러블 슈팅
 - [임시 트러블 슈팅 글]()
